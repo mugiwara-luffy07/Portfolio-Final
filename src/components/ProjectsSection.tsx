@@ -3,28 +3,28 @@ import { Github, ExternalLink } from "lucide-react";
 
 const projects = [
   {
-    name: "DevConnect",
-    description: "A real-time collaborative coding platform with built-in video chat and shared terminals for remote pair programming.",
-    tech: ["React", "Node.js", "WebSocket", "Docker"],
+    name: "Employee Salary Prediction",
+    description: "AI/ML project completed during Edunet Foundation internship, focused on data preparation, model training, evaluation, and performance improvement via hyperparameter tuning.",
+    tech: ["Python", "Machine Learning", "Model Training", "Data Preprocessing"],
     github: "#",
     demo: "#",
-    filename: "devconnect.tsx",
+    filename: "employee-salary-prediction.py",
   },
   {
-    name: "CloudDeploy",
-    description: "One-click deployment tool for containerized apps with automatic SSL, monitoring dashboards, and rollback support.",
-    tech: ["Golang", "Kubernetes", "PostgreSQL", "gRPC"],
+    name: "Civic Pulse",
+    description: "Smart India Hackathon 2025 finalist project, selected among 400+ teams, built as a civic-focused platform.",
+    tech: ["Full-Stack Development", "Hackathon", "Problem Solving"],
     github: "#",
     demo: "#",
-    filename: "clouddeploy.go",
+    filename: "civic-pulse.ts",
   },
   {
-    name: "MarkdownAI",
-    description: "AI-powered markdown editor with smart auto-completion, export to PDF/HTML, and real-time collaborative editing.",
-    tech: ["Next.js", "TypeScript", "OpenAI", "Tailwind"],
+    name: "Full-Stack Web Applications",
+    description: "Developed 5+ full-stack applications showcasing real-world problem solving with frontend, backend, and database integration.",
+    tech: ["JavaScript", "React.js", "Node.js", "MongoDB", "SQL"],
     github: "#",
     demo: "#",
-    filename: "markdownai.ts",
+    filename: "portfolio-projects.js",
   },
 ];
 

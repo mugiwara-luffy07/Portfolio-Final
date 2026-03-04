@@ -1,18 +1,18 @@
 import { motion } from "framer-motion";
 
 const skills = [
-  { name: "React", icon: "⚛️", level: 90 },
-  { name: "TypeScript", icon: "🔷", level: 85 },
-  { name: "Node.js", icon: "🟢", level: 80 },
-  { name: "Golang", icon: "🐹", level: 70 },
-  { name: "JavaScript", icon: "🟨", level: 92 },
-  { name: "Tailwind CSS", icon: "🎨", level: 88 },
-  { name: "PostgreSQL", icon: "🐘", level: 75 },
-  { name: "MongoDB", icon: "🍃", level: 72 },
-  { name: "Docker", icon: "🐳", level: 65 },
-  { name: "Git", icon: "📦", level: 88 },
+  { name: "JavaScript", icon: "🟨", level: 90 },
+  { name: "React.js", icon: "⚛️", level: 88 },
+  { name: "Node.js", icon: "🟢", level: 90 },
+  { name: "Express.js", icon: "🚂", level: 92 },
+  { name: "MongoDB", icon: "🍃", level: 82 },
+  { name: "SQL", icon: "🗃️", level: 80 },
   { name: "Python", icon: "🐍", level: 78 },
-  { name: "Next.js", icon: "▲", level: 82 },
+  { name: "HTML5", icon: "🌐", level: 86 },
+  { name: "CSS3", icon: "🎨", level: 84 },
+  { name: "Bootstrap", icon: "🅱️", level: 80 },
+  { name: "Figma", icon: "🧩", level: 76 },
+  { name: "Back-End Web Development", icon: "🛠️", level: 88 },
 ];
 
 const SkillsSection = () => {
@@ -71,7 +71,7 @@ const SkillsSection = () => {
           transition={{ delay: 0.5 }}
           className="mt-12 flex flex-wrap gap-3 justify-center"
         >
-          {["REST APIs", "GraphQL", "CI/CD", "AWS", "Firebase", "Redis", "Kubernetes", "Linux", "Vim", "VS Code"].map(
+          {["REST APIs", "Firebase", "Database Design", "Machine Learning", "Data Preprocessing", "Model Training", "Security Fundamentals", "Ethical Hacking", "Threat Analysis", "AI/ML"].map(
             (tag) => (
               <span key={tag} className="skill-tag">
                 {tag}
